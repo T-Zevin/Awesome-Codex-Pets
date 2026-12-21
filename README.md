@@ -115,6 +115,7 @@ pet-name/
 | petty | Codex 资源播放器 | https://github.com/LeslieLeung/petty |
 | petdex-dock | 桌面边缘宠物 | https://github.com/felipetodev/petdex-dock |
 | multi-codex-pets | 多宠物/内置资源读取 | https://github.com/anthnykr/multi-codex-pets |
+| [ReMynd](https://remyndai.com) | macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。 | - |
 
 ### 📦 具体宠物包
 
